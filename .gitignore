@@ -1,0 +1,49 @@
+# ===== Java / Maven =====
+target/
+*.class
+*.jar
+!src/main/resources/**/*.jar
+*.war
+*.ear
+
+# ===== IDE =====
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+*.swp
+*.swo
+
+# ===== 构建输出 =====
+build/
+out/
+dist/
+.mvn/wrapper/maven-wrapper.jar
+
+# ===== 日志 =====
+*.log
+logs/
+
+# ===== 大模型文件（超过 GitHub 100MB 限制，本地保留）=====
+src/main/resources/model/**/*.onnx
+*.onnx
+
+# ===== 敏感配置（真实密钥，绝不提交）=====
+.env
+.env.local
+application-local.yml
+application-prod.yml
+*.pem
+*.key
+*.keystore
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== 临时文件 =====
+*.tmp
+*.bak
